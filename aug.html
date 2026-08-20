@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>הצייד עליאקספרס - VIP</title>
+    <title>הצייד עליאקספרס</title>
 
-    <!-- TikTok Pixel Code Start -->
     <script>
     !function (w, d, t) {
       w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
@@ -16,22 +15,18 @@
       ttq.page();
     }(window, document, 'ttq');
     </script>
-    <!-- TikTok Pixel Code End -->
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg-color: #0F172A;
-            --card-bg: #1E293B;
-            --accent-orange: #FF4500;
-            --accent-pink: #FF0050;
+            --bg-color: #FAFAFA;
+            --accent-orange: #FF4747;
+            --secondary-orange: #FF6A00;
             --wa-green: #25D366;
-            --text-main: #F8FAFC;
-            --text-sub: #94A3B8;
+            --text-main: #1E293B;
+            --text-sub: #64748B;
         }
 
         * {
@@ -42,7 +37,7 @@
         }
 
         body {
-            background-color: #020617;
+            background-color: #F1F5F9;
             color: var(--text-main);
             display: flex;
             justify-content: center;
@@ -58,61 +53,48 @@
             display: flex;
             flex-direction: column;
             position: relative;
-            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
-            border-left: 1px solid #334155;
-            border-right: 1px solid #334155;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
         }
 
-        /* Top TikTok Style Badge */
+        /* Top Banner */
         .top-notice {
-            background: linear-gradient(90deg, var(--accent-pink), var(--accent-orange));
+            background: linear-gradient(90deg, var(--accent-orange), var(--secondary-orange));
             color: #FFFFFF;
             text-align: center;
-            padding: 8px 12px;
-            font-size: 0.85rem;
-            font-weight: 800;
-            letter-spacing: 0.5px;
+            padding: 10px 12px;
+            font-size: 0.9rem;
+            font-weight: 700;
         }
 
         .header {
-            padding: 28px 20px 16px;
+            padding: 32px 24px 16px;
             text-align: center;
         }
 
-        .tag-pill {
-            display: inline-block;
-            background: rgba(255, 69, 0, 0.15);
-            color: #FF7A00;
-            border: 1px solid rgba(255, 122, 0, 0.3);
-            font-size: 0.8rem;
-            font-weight: 700;
-            padding: 5px 14px;
-            border-radius: 30px;
-            margin-bottom: 14px;
-        }
-
         .main-title {
-            font-size: 2.4rem;
+            font-size: 2.5rem;
             font-weight: 800;
             line-height: 1.1;
             margin-bottom: 12px;
+            color: var(--text-main);
         }
 
         .main-title span {
-            background: linear-gradient(45deg, #FF4500, #FF0050);
+            color: var(--accent-orange);
+            background: linear-gradient(45deg, var(--accent-orange), var(--secondary-orange));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
         .subtitle {
-            font-size: 1.05rem;
+            font-size: 1.1rem;
             color: var(--text-sub);
-            line-height: 1.45;
-            margin-bottom: 20px;
+            line-height: 1.5;
+            margin-bottom: 24px;
             font-weight: 400;
         }
 
-        /* Call to Action Button */
+        /* CTA Button */
         .cta-btn {
             display: flex;
             align-items: center;
@@ -121,12 +103,12 @@
             background-color: var(--wa-green);
             color: #FFFFFF;
             text-decoration: none;
-            font-size: 1.25rem;
+            font-size: 1.3rem;
             font-weight: 800;
             padding: 18px 20px;
             border-radius: 50px;
-            margin: 10px 20px;
-            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+            margin: 0 24px 8px;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
             animation: pulse-green 2s infinite;
         }
 
@@ -137,175 +119,10 @@
         }
 
         @keyframes pulse-green {
-            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-            70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
             100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
         }
 
         .sub-btn-text {
-            font-size: 0.8rem;
-            color: var(--text-sub);
-            text-align: center;
-            margin-bottom: 24px;
-        }
-
-        /* Benefits Grid */
-        .benefits-section {
-            padding: 0 20px 24px;
-        }
-
-        .section-header {
-            font-size: 1.25rem;
-            font-weight: 800;
-            margin-bottom: 16px;
-            text-align: center;
-        }
-
-        .benefit-card {
-            background-color: var(--card-bg);
-            border: 1px solid #334155;
-            border-radius: 16px;
-            padding: 16px;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .benefit-icon {
-            font-size: 1.8rem;
-            background: rgba(255, 255, 255, 0.05);
-            padding: 10px;
-            border-radius: 12px;
-            line-height: 1;
-        }
-
-        .benefit-text h4 {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text-main);
-            margin-bottom: 2px;
-        }
-
-        .benefit-text p {
-            font-size: 0.88rem;
-            color: var(--text-sub);
-        }
-
-        /* Urgency Banner */
-        .urgency-box {
-            background: linear-gradient(135deg, rgba(255,69,0,0.1), rgba(255,0,80,0.1));
-            border: 1px solid rgba(255,69,0,0.3);
-            border-radius: 16px;
-            padding: 16px;
-            margin: 10px 20px 24px;
-            text-align: center;
-        }
-
-        .urgency-box p {
-            font-size: 0.95rem;
-            color: #FCA5A5;
-            font-weight: 600;
-        }
-
-        .footer {
-            margin-top: auto;
-            background-color: #090D16;
-            padding: 24px 20px 32px;
-            text-align: center;
-            border-top: 1px solid #1E293B;
-        }
-
-        .footer-title {
-            font-size: 1.2rem;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
-
-        .copyright {
-            font-size: 0.75rem;
-            color: #64748B;
-            margin-top: 20px;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="mobile-container">
-
-        <!-- Top Banner -->
-        <div class="top-notice">
-            ⚡ הדילים שעפים בטיקטוק - עכשיו בוואטסאפ!
-        </div>
-
-        <!-- Header Section -->
-        <header class="header">
-            <span class="tag-pill">🔥 קהילת הדילים של עליאקספרס</span>
-            <h1 class="main-title">הצייד <span>עליאקספרס</span></h1>
-            <p class="subtitle">למה לשלם מחיר מלא? קהילת הצרכנוות שמביאה לכם את הדילים הכי שווים, הקופונים הנסתרים וטעויות המחיר מעליאקספרס – ישר לוואטסאפ!</p>
-        </header>
-
-        <!-- CTA Button #1 -->
-        <a href="https://chat.whatsapp.com/GR5BoqZH6sV21xCO9CEtHV" class="cta-btn" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24">
-                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-            </svg>
-            הצטרפות מהירה לוואטסאפ
-        </a>
-        <div class="sub-btn-text">🤫 קבוצה שקטה לחלוטין • רק דילים שווים • ללא חפירות</div>
-
-        <!-- Benefits Section -->
-        <section class="benefits-section">
-            <h2 class="section-header">מה מחכה לך בקבוצה?</h2>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">🏷️</div>
-                <div class="benefit-text">
-                    <h4>קופונים בלעדיים</h4>
-                    <p>קודים נסתרים שמורידים את המחיר בקופה בעשרות אחוזים.</p>
-                </div>
-            </div>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">🎯</div>
-                <div class="benefit-text">
-                    <h4>הגאדג'טים הכי ויראליים</h4>
-                    <p>מוצרים שראית בטיקטוק במחירים הכי נמוכים ברשת.</p>
-                </div>
-            </div>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">🚨</div>
-                <div class="benefit-text">
-                    <h4>התראות על טעויות מחיר</h4>
-                    <p>תופסים את הדילים השווים לפני שהמלאי או הקופון נגמר.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Urgency Note -->
-        <div class="urgency-box">
-            <p>⚡ <strong>שימו לב:</strong> קופוני הבזק נחטפים במהירות! מומלץ להצטרף ולשמור את הקבוצה זמינה.</p>
-        </div>
-
-        <!-- Footer / CTA #2 -->
-        <footer class="footer">
-            <h3 class="footer-title">אל תפסידו את הדיל הבא!</h3>
-            <p class="subtitle" style="font-size: 0.95rem; margin-bottom: 16px;">תתחילו לקנות חכם כבר מהיום.</p>
-
-            <a href="https://chat.whatsapp.com/GR5BoqZH6sV21xCO9CEtHV" class="cta-btn" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24">
-                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-            </svg>
-            ללחיצה והצטרפות מיידית
-        </a>
-
-        <div class="copyright">
-            © הצייד עליאקספרס - TikTok Edition
-        </div>
-    </footer>
-
-</div>
-
-</body>
-</html>
+            font-size:
